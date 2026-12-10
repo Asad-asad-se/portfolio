@@ -1,4 +1,4 @@
-/*
+﻿/*
   All the lists on the site live here. To add something, copy an entry,
   paste it in the right list, and change the text. No other file needs editing.
   See README.md for a step by step guide.
@@ -56,6 +56,13 @@ window.SITE = {
     },
     {
       type: "project",
+      title: "ApniBike",
+      summary: "A bike rental service I run for NUST students in Islamabad. A student picks an hourly, daily or monthly plan, fills a form with their documents and confirms on WhatsApp. Plans start at 150 PKR per hour, and I confirm bookings myself.",
+      media: { image: "images/projects/apnibike.png", alt: "The ApniBike home page: need a bike, take one" },
+      links: { live: "https://apnibike.netlify.app/" }
+    },
+    {
+      type: "project",
       title: "WhatsApp Chat Summariser",
       summary: "Paste a chat or upload an exported .txt file, pick how many recent messages to include, and get the main topics and the important messages, written by Claude. It installs on a phone like an app.",
       stack: ["JavaScript", "Tailwind CSS", "Anthropic API"],
@@ -83,14 +90,6 @@ window.SITE = {
       summary: "",
       stack: [],
       media: { image: "images/projects/2nd-year-streak.jpg", alt: "" },
-      links: { live: "", github: "" }
-    },
-    {
-      type: "project",
-      title: "ApniBike",
-      summary: "",
-      stack: [],
-      media: { image: "images/projects/apnibike.jpg", alt: "" },
       links: { live: "", github: "" }
     },
     ------------------------------------------------------------------------------------ */
