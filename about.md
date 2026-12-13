@@ -1,12 +1,13 @@
-# About Muhammad Asad Ullah
+# About me
 
-I'm Asad, a software engineering student at NUST Islamabad (since 2025). I build websites and online stores for businesses, and custom software when a business needs it.
+I'm Asad. I build websites and online stores for businesses.
 
-## DentaDesk
-I designed, built and deployed DentaDesk, a management system for dental clinics. It handles patient records, a tooth chart, billing with part payments, appointments and WhatsApp reminders. Each clinic has its own isolated database. [Open the app](https://asad-dental-clinic.web.app/).
+I study software engineering at NUST in Islamabad. I work with businesses in Pakistan and abroad.
 
-## Other work
-I build websites, including an online store for [Amaiba Collection](https://amaiba.vercel.app/). I also run [ApniBike](https://apnibike.netlify.app/), a bike rental service for NUST students.
+## What I've built
 
-## Teaching
-Since November 2025 I've been a volunteer lead mentor for 36 students preparing for NUST admission. I also tutor physics and maths.
+- [Amaiba Collection](https://amaiba.vercel.app/): an online clothing store with cash on delivery and WhatsApp orders.
+- [DentaDesk](https://asad-dental-clinic.web.app/): clinic software for records, billing and appointments. A dental clinic in Layyah uses it.
+- [ApniBike](https://apnibike.netlify.app/): a bike rental site for NUST students.
+
+[Message on WhatsApp](https://wa.me/923042409964) | [Prices](/#services)

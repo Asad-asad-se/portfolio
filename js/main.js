@@ -71,7 +71,7 @@
   mount("contact-links", SITE.contacts.map(function (c) {
     var external = c.href.indexOf("http") === 0;
     return el("li", {}, el("a", {
-      class: "logo-btn", href: c.href, "aria-label": c.label, title: c.label,
+      class: "logo-btn brand-" + c.id, href: c.href, "aria-label": c.label, title: c.label,
       target: external ? "_blank" : null, rel: external ? "noopener" : null
     }, icon(c.id)));
   }));

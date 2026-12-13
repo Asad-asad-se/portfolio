@@ -124,7 +124,7 @@ p + p{margin-top:1em}
 .logo-btn:hover{background:var(--yellow);border-color:var(--yellow);color:var(--black)}
 .logo-btn .ico{width:26px;height:26px;margin:0}
 
-.foot{padding-top:28px;padding-bottom:48px;color:var(--muted);font-size:.95rem;}
+
 
 /* Narrow screens */
 @media (max-width:900px){
@@ -141,3 +141,27 @@ p + p{margin-top:1em}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important}}
 
+
+/* Official brand colours for the logo buttons */
+.logo-btn.brand-whatsapp{background:#25D366;border-color:#25D366;color:#fff}
+.logo-btn.brand-linkedin{background:#0A66C2;border-color:#0A66C2;color:#fff}
+.logo-btn.brand-github{background:#181717;border-color:#181717;color:#fff}
+.logo-btn.brand-email{background:#EA4335;border-color:#EA4335;color:#fff}
+.logo-btn[class*="brand-"]:hover,.contact .logo-btn[class*="brand-"]:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.logo-btn{transition:transform .15s,filter .15s}
+
+/* Footer */
+.foot{border-top:1px solid var(--rule);padding:40px 0 48px;color:var(--muted);font-size:.95rem}
+.foot-in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+.foot-name{color:var(--cream);font-weight:700;font-size:1.1rem}
+.foot-meta{margin-top:.3rem}
+.foot-meta a{color:var(--cream)}
+.foot-social{margin-top:0}
+.foot-social .logo-btn{width:48px;height:48px}
+.foot-social .logo-btn .ico{width:22px;height:22px}
+.foot-social .brand-github{background:#fff;border-color:#fff;color:#181717}
+
+/* Key/value list on the Contact page */
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:.6rem 2rem;margin-top:2rem}
+.facts dt{color:var(--muted)}
+.facts dd{margin:0}

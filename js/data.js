@@ -8,9 +8,10 @@ window.SITE = {
   /* Round logo buttons in the Contact section. `id` picks the logo
      (whatsapp, email, linkedin, github). */
   contacts: [
-    { id: "email",    label: "Email",    href: "mailto:asadbhutta539@gmail.com" },
+    { id: "whatsapp", label: "WhatsApp", href: "https://wa.me/923042409964" },
     { id: "linkedin", label: "LinkedIn", href: "https://www.linkedin.com/in/muhammad-asad-ullah-dentadesk" },
-    { id: "github",   label: "GitHub",   href: "https://github.com/Asad-asad-se" }
+    { id: "github",   label: "GitHub",   href: "https://github.com/Asad-asad-se" },
+    { id: "email",    label: "Email",    href: "mailto:asadbhutta539@gmail.com" }
   ],
 
   /*
