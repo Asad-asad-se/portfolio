@@ -1,64 +1,119 @@
-# Portfolio: how to edit
+# Muhammad Asad Ullah — Portfolio
 
-This is a plain static site. There is no build step. Open `index.html` in a browser, or push the folder to GitHub and let Netlify serve it.
+I build websites and online stores for businesses.
 
-## Where things live
+**Live site:** https://muhammad-asad-ullah.netlify.app
+**WhatsApp:** [0304 2409964](https://wa.me/923042409964)
+
+---
+
+## About the site
+
+A fast, plain static site. No framework and no build step.
+It works well on phones.
+
+**What's on the page**
+
+1. Hero with photo and a WhatsApp button
+2. Services with prices and delivery time
+3. Four recent projects
+4. How it works, in three steps
+5. About and a client quote
+6. Contact
+
+**Built with:** HTML, CSS and plain JavaScript. Hosted on Netlify.
+
+---
+
+## Run it locally
+
+Open `index.html` in a browser. That's it.
+
+Or, to test it like a real server:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000.
+
+---
+
+## Deploy
+
+Push to `main`. Netlify publishes it in a minute or two.
+
+---
+
+## How to edit
+
+### Where things live
 
 | What | File |
 | --- | --- |
-| Projects, websites, quotes, skills, contact logos | `js/data.js` |
-| Headline, DentaDesk section, About text | `index.html` |
-| Colours, fonts, spacing | `css/style.css` (colours are the variables at the top) |
-| Code that builds the lists from `data.js` | `js/main.js` (you should not need to touch it) |
-| Logos used for the contact buttons | `js/icons.js` |
+| Headline, prices, How it works, About text | `index.html` |
+| Recent work, client quotes, contact logos | `js/data.js` |
+| Colours, fonts, spacing | `css/style.css` |
+| PKR / USD price switch | `js/pricing.js` |
+| Code that builds the lists | `js/main.js` (no need to touch it) |
 
-## Add a project (for example 2nd Year Streak or ApniBike)
+### Change a project in Recent work
 
-1. Save a screenshot in `images/projects/`, for example `apnibike.jpg`. About 1600 pixels wide is plenty. The top of the image is what shows, so crop it to the home page.
-2. Open `js/data.js`. Find the `projects` list. A ready-made example is sitting there inside a comment. Remove the `/*` and `*/` marks around one entry, or copy this and paste it above the closing `]`:
+Keep it to your 4 best pieces. Coursework stays on GitHub.
+
+1. Save a screenshot in `images/projects/`, about 1600 px wide. The top left shows.
+2. Open `js/data.js`, find the `work` list and edit an entry:
 
 ```js
 {
-  type: "project",
-  title: "ApniBike",
-  summary: "One or two plain sentences about what it does.",
-  stack: ["JavaScript", "Firebase"],
-  media: { image: "images/projects/apnibike.jpg", alt: "What the screenshot shows" },
-  links: { live: "https://...", github: "https://github.com/Asad-asad-se/..." }
+  kind: "Online store",
+  title: "Name",
+  summary: "One short sentence.",
+  image: "images/projects/name.jpg",
+  alt: "What the screenshot shows",
+  links: { live: "https://...", video: "" }
 },
 ```
 
-3. Save and refresh the page.
+3. Save and refresh. An empty link shows no button.
 
-Notes:
-- `type: "project"` shows it under Projects. `type: "website"` shows it under Websites.
-- A project with `media` gets a large row. A project without `media` goes into the compact list.
-- `links` can have `live`, `github`, `linkedin` and `video`. If a link is empty or missing, its button simply does not appear.
-- For a video demo use `media: { video: "videos/x.mp4", poster: "images/projects/x.png" }`. Add `portrait: true` for a phone-shaped video.
-- Entries show in the same order as in the file.
+### Change prices or delivery days
 
-## Add the GitHub links you already have
+Both are in `index.html`, in the "What I build" section.
+Each price has a PKR version (`data-pk`) and a USD version (`data-intl`). Change both.
 
-In `js/data.js`, find the project and put the repository address in `links: { github: "" }`. The "Code on GitHub" button appears by itself.
+### Add a client quote
 
-## Other lists
+Add an entry to `testimonials` in `js/data.js`.
+Only real clients, with their permission.
 
-- Quotes: add an entry to `testimonials`.
-- Skills: add a line to `skills`.
-- Contact logos: add an entry to `contacts`. The `id` must be one of `whatsapp`, `email`, `linkedin`, `github`. To add another logo, add its SVG to `js/icons.js` under a new name.
+### Change colours
 
-## Changing the colours
+Edit the variables at the top of `css/style.css`:
+`--black`, `--yellow`, `--cream`. Everything else follows.
 
-Open `css/style.css` and edit the variables at the top (`--black`, `--yellow`, `--cream`). Everything else follows.
+### After any homepage change
+
+Update `index.md` with the same text.
+Search engines and AI tools read that file instead of the page.
+
+---
 
 ## Folders
 
 ```
-index.html
+index.html            the homepage
+about.html  contact.html  privacy.html  404.html
+*.md                  plain-text copies of each page
 css/style.css
-js/data.js   js/main.js   js/icons.js
-fonts/       the Bricolage Grotesque font file, loaded from this folder
-images/      hero.jpg, og-image.jpg
-images/projects/   screenshots and video posters
-videos/      demo videos
+js/data.js  main.js  pricing.js  icons.js
+images/               photo and social preview
+images/projects/      project screenshots
+videos/               demo videos
+fonts/                font files, served from here
+netlify/              serves the .md copies when asked
 ```
+
+---
+
+© Muhammad Asad Ullah, Islamabad, Pakistan
