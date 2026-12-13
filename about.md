@@ -1,6 +1,6 @@
 # About Muhammad Asad Ullah
 
-I'm Asad, a software engineering student at NUST Islamabad (since 2025). I build software for clinics and small businesses.
+I'm Asad, a software engineering student at NUST Islamabad (since 2025). I build websites and online stores for businesses, and custom software when a business needs it.
 
 ## DentaDesk
 I designed, built and deployed DentaDesk, a management system for dental clinics. It handles patient records, a tooth chart, billing with part payments, appointments and WhatsApp reminders. Each clinic has its own isolated database. [Open the app](https://asad-dental-clinic.web.app/).

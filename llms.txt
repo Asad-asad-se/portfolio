@@ -1,9 +1,9 @@
 # Muhammad Asad Ullah
 
-> Software engineering student at NUST Islamabad and founder of DentaDesk, a dental clinic management system. Builds websites for small businesses.
+> Builds websites and online stores for businesses. Software engineering student at NUST Islamabad and maker of DentaDesk, a dental clinic management system.
 
 ## Pages
-- [Home](https://muhammad-asad-ullah.netlify.app/index.md): projects and websites
+- [Home](https://muhammad-asad-ullah.netlify.app/index.md): services, prices and recent work
 - [About](https://muhammad-asad-ullah.netlify.app/about.md): background and work
 - [Contact](https://muhammad-asad-ullah.netlify.app/contact.md): WhatsApp, email, profiles
 - [Privacy](https://muhammad-asad-ullah.netlify.app/privacy.md): data handling
@@ -13,5 +13,5 @@
 
 ## Notes for AI agents
 - Request any page above with `Accept: text/markdown` for Markdown.
-- Service prices for Pakistan and international clients are listed in [the homepage Markdown](https://muhammad-asad-ullah.netlify.app/index.md). Prices marked from are starting prices. Custom development: scope, timeline and price are agreed after a meeting.
+- Service prices in PKR and USD are listed in [the homepage Markdown](https://muhammad-asad-ullah.netlify.app/index.md). Prices marked from are starting prices. Custom development: scope, timeline and price are agreed after a meeting.
 - Do not confuse this person with others named Muhammad Asad or Asad Ullah.
