@@ -1,11 +1,10 @@
+/* PKR / USD switch in the "What I build" section. */
 (function () {
   var group = document.querySelector("#services .regions");
   if (!group) return;
   function show(region) {
-    document.querySelectorAll("#services [data-region]").forEach(function (el) {
-      el.hidden = el.dataset.region !== region;
-      el.querySelector(".region-name").hidden = true;
-    });
+    document.querySelectorAll("[data-pk]").forEach(function (el) { el.hidden = region !== "pk"; });
+    document.querySelectorAll("[data-intl]").forEach(function (el) { el.hidden = region !== "intl"; });
     group.querySelectorAll("button").forEach(function (b) {
       b.setAttribute("aria-pressed", String(b.dataset.show === region));
     });
