@@ -147,3 +147,16 @@ p + p{margin-top:1em}
   .facts dt{margin-top:.9rem}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important}}
+
+/* Services */
+.regions{display:flex;gap:8px;margin-top:24px}
+.regions[hidden]{display:none}
+.regions button{font:inherit;font-weight:700;padding:8px 16px;border:1px solid var(--rule);border-radius:8px;background:none;color:var(--cream);cursor:pointer}
+.regions button[aria-pressed="true"]{background:var(--yellow);border-color:var(--yellow);color:var(--black)}
+.region-name{margin-top:32px}
+.prices{list-style:none;margin-top:24px}
+.prices li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;padding:24px 0;border-top:1px solid var(--rule)}
+.prices li div{flex:1 1 280px}
+.prices li p{margin-top:4px;color:var(--muted)}
+.prices li .price{color:var(--yellow);font-weight:700;font-size:1.25rem}
+.custom{margin-top:24px}

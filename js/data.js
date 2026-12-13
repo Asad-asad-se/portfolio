@@ -32,14 +32,6 @@ window.SITE = {
   projects: [
     {
       type: "project",
-      title: "Al Baqr WhatsApp bot",
-      summary: "A booking bot for Al Baqr, an AC repair and maintenance business. It talks to customers on WhatsApp, collects the service type, address and issue, flags urgent or unsafe faults so they get answered first, and confirms the booking in the same chat.",
-      stack: ["Node.js", "WhatsApp Business API"],
-      media: { video: "videos/albaqr-chatbot-demo.mp4", poster: "images/projects/albaqr-poster.png", portrait: true, alt: "Demo of the Al Baqr booking bot in a WhatsApp chat" },
-      links: { github: "" }
-    },
-    {
-      type: "project",
       title: "Amaiba Collection",
       summary: "An online store for a women's suits brand. Customers browse 2-piece and 3-piece suits, check the size guide, fill a cart and order with cash on delivery or on WhatsApp. The owner gets an admin panel for suits, orders, sales and settings. The site supports more than one language and is set up for search engines.",
       stack: ["Next.js", "React", "Tailwind CSS", "Firebase", "Cloudinary"],
@@ -78,8 +70,8 @@ window.SITE = {
     {
       type: "project",
       title: "Tower Blaster",
-      summary: "An Android strategy game with a local two-player mode and a single-player mode against the computer. I wrote the game logic, the turn rules and the number-arranging system.",
-      stack: ["Java", "Android"],
+      summary: "A strategy game with a local two-player mode and a single-player mode against the computer. I wrote the game logic, the turn rules and the number-arranging system.",
+      stack: ["C++"],
       links: { github: "" }
     },
 
