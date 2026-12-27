@@ -23,6 +23,16 @@ Visit http://localhost:8000.
 - Keep Markdown mirrors and `llms.txt` current when changing public content. The Netlify edge function negotiates Markdown on supported page routes.
 - Keep the canonical URLs and sitemap current. Existing anchor URLs are preserved.
 
+## Validation
+
+Run the dependency-free smoke checks before committing changes:
+
+```bash
+python3 tests/check_site.py
+```
+
+The checks cover local assets, anchors, page landmarks, image accessibility basics and sitemap syntax. Review layouts and behavior in the browser as well.
+
 ## Release
 
-This redesign is prepared on an independent branch for review. Do not merge to main until the owner approves; main is the existing Netlify production branch. No new deployment is required to preview locally.
+Main is the existing Netlify production branch. Preview and validate changes in a separate branch before merging them. Netlify automatically publishes the production branch.
