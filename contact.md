@@ -1,9 +1,9 @@
-# Contact
+# Contact Muhammad Asad Ullah
 
-Tell me what your business does and what you need. I'll reply with a clear price.
+Open to remote roles, internships, freelance work and agency collaboration. Based in Islamabad, Pakistan.
 
-- WhatsApp: [0304 2409964](https://wa.me/923042409964)
-- Email: asadbhutta539@gmail.com
-- LinkedIn: https://www.linkedin.com/in/muhammad-asad-ullah-dentadesk
-- GitHub: https://github.com/Asad-asad-se
-- Based in Islamabad, Pakistan
+Email: asadbhutta539@gmail.com
+
+- [WhatsApp](https://wa.me/923042409964)
+- [LinkedIn](https://www.linkedin.com/in/muhammad-asad-ullah-dentadesk/)
+- [GitHub](https://github.com/Asad-asad-se)

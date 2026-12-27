@@ -1,36 +1,36 @@
 # Muhammad Asad Ullah
+Software developer, product builder and Software Engineering student at NUST SEECS, Islamabad. Originally from Fatehpur, Layyah.
 
-I build websites and online stores for businesses. More customers find you on Google and order on WhatsApp.
+I build full-stack products, applied AI systems and business automation. Open to remote engineering roles, internships, freelance work and agency collaborations.
 
-WhatsApp: [0304 2409964](https://wa.me/923042409964)
+## Selected work
 
-## What I build
+- CSS Masterclass: An AI sales assistant that handles course inquiries on WhatsApp, powered by Gemini. Reported average: 40–50 chats per day.
+- DentaDesk: A deployed dental practice management system that brings patient records, appointments, clinical charting and billing together. 
+- StackAtlas: A C++17 search engine our team built for approximately 100,000 threads across ten Stack Exchange sites. 
 
-- Business website: from PKR 50,000 (from $500), ready in 5 days. Up to 5 pages that work well on phones, a WhatsApp button and contact form, set up so Google can find you.
-- Online store: from PKR 100,000 (from $1,000), ready in 7 days. Products, cart and checkout, cash on delivery and WhatsApp orders, an admin panel for products and orders.
-- Custom software: price after a call, from 10 days. Booking, billing or record systems and dashboards. Scope and price are agreed first.
+[Explore all projects](work.md)
 
-Optional upkeep after launch: PKR 2,500 ($30) a month for small updates and fixes.
+## Services
 
-## Recent work
+- Full-stack development: websites, e-commerce, SaaS, dashboards and APIs.
+- Applied AI and automation: LLM integrations, conversation systems and workflows.
+- Product and agency collaboration: MVPs, ongoing development and subcontracting.
 
-- Amaiba Collection (online store): a clothing store with cart, cash on delivery, WhatsApp orders and an admin panel for the owner. https://amaiba.vercel.app/
-- DentaDesk (custom software): clinic software for patient records, billing, appointments and WhatsApp reminders. In use at a dental clinic in Layyah. https://asad-dental-clinic.web.app/
-- ApniBike (booking website): a bike rental site for NUST students. https://apnibike.netlify.app/
-- Jazeera Foods (business website): a product website for a food brand.
-
-## How it works
-
-1. We talk. Tell me about your business on WhatsApp. You get a clear price before any work starts.
-2. I build. I share the site as I build it, and you ask for changes.
-3. You go live. I put the site online and show you how to use it.
+Project starting estimates (scope and timeline agreed first):
+- Business website: PKR 50,000 or USD 500; typically 5 days.
+- Online store: PKR 100,000 or USD 1,000; typically 7 days.
+- Custom software: scope and price agreed after a discussion.
+- Optional small-update maintenance: PKR 2,500 or USD 30 per month.
 
 ## About
 
-I'm Asad, a software engineering student at NUST in Islamabad. I build sites for businesses in Pakistan and abroad.
+I am 18, at NUST SEECS, and originally from Fatehpur, Layyah. I mentored students through Apna Tutor and am building a 50-day content series on LinkedIn and Instagram. I plan to teach AI-assisted web development.
 
-> "We've been using DentaDesk for a while now and it really solved our daily paperwork problem. Everything sits in one place and the software is very smooth to use." Habib Dental Clinic, Fatehpur, Layyah
+## Contact
 
-## More
+Email: asadbhutta539@gmail.com
 
-[About](/about) | [Contact](/contact) | [Privacy](/privacy)
+- [WhatsApp](https://wa.me/923042409964)
+- [LinkedIn](https://www.linkedin.com/in/muhammad-asad-ullah-dentadesk/)
+- [GitHub](https://github.com/Asad-asad-se)
