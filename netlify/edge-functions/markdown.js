@@ -1,5 +1,5 @@
 const PAGES = { "/": "/index.md", "/index.html": "/index.md" };
-for (const p of ["about", "contact", "privacy"]) {
+for (const p of ["about", "contact", "privacy", "work"]) {
   for (const path of [`/${p}`, `/${p}/`, `/${p}.html`]) PAGES[path] = `/${p}.md`;
 }
 
@@ -42,3 +42,4 @@ export const config = {
   path: "/*",
   excludedPath: ["/css/*", "/js/*", "/images/*", "/videos/*", "/fonts/*"],
 };
+

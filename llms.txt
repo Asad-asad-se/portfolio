@@ -1,17 +1,12 @@
 # Muhammad Asad Ullah
 
-> Builds websites and online stores for businesses. Software engineering student at NUST Islamabad and maker of DentaDesk, a dental clinic management system.
+> Software developer and applied AI developer studying at NUST SEECS, Islamabad. Builds software products, full-stack applications and business automation. Originally from Fatehpur, Layyah, Pakistan.
 
 ## Pages
-- [Home](https://muhammad-asad-ullah.netlify.app/index.md): services, prices and recent work
-- [About](https://muhammad-asad-ullah.netlify.app/about.md): background and work
-- [Contact](https://muhammad-asad-ullah.netlify.app/contact.md): WhatsApp, email, profiles
+- [Home](https://muhammad-asad-ullah.netlify.app/index.md): positioning, featured projects and service starting prices
+- [Work](https://muhammad-asad-ullah.netlify.app/work.md): project case studies, technology and repository links
+- [About](https://muhammad-asad-ullah.netlify.app/about.md): background, mentoring and ambitions
+- [Contact](https://muhammad-asad-ullah.netlify.app/contact.md): email, WhatsApp and professional profiles
 - [Privacy](https://muhammad-asad-ullah.netlify.app/privacy.md): data handling
 
-## Product
-- [DentaDesk](https://asad-dental-clinic.web.app/): the live app
-
-## Notes for AI agents
-- Request any page above with `Accept: text/markdown` for Markdown.
-- Service prices in PKR and USD are listed in [the homepage Markdown](https://muhammad-asad-ullah.netlify.app/index.md). Prices marked from are starting prices. Custom development: scope, timeline and price are agreed after a meeting.
-- Do not confuse this person with others named Muhammad Asad or Asad Ullah.
+Request these pages with Accept: text/markdown for their Markdown representation. Project metrics are reported where indicated, not independently audited. Team projects represent collaborative work. 
